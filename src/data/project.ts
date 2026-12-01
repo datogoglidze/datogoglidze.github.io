@@ -12,75 +12,69 @@ export interface Project {
 export const PROJECTS: Project[] = [
   {
     id: 1,
-    name: "GitHub Workflow Dispatcher",
+    name: "Bolt Integration",
     description:
-      "Distributed dispatching and scheduling platform running ~30 workflows an average of 10,000 times monthly across 30 servers to replace unreliable GitHub Actions native cron schedules; built with FastAPI, APScheduler, SQLite, React 19, and Docker, featuring token bucket rate limiting with jitter, a management dashboard, and a FastMCP server for AI agent workflow automation.",
+      "Periodically synchronizes products, prices, and inventory remainders with Bolt API.",
     image: {
-      name: "GitHub Workflow Dispatcher",
-      source: "/main-page/workflow-scheduler.jpg",
+      name: "Bolt Integration",
+      source: "/main-page/bolt-integration.png",
     },
     isPrivate: true,
   },
   {
     id: 2,
-    name: "Actions",
-    description: "Reusable Workflows for project deployment.",
+    name: "Warehouse Management System",
+    description:
+      "Full-stack platform built with Python (FastAPI), React, DevExtreme, and MSSQL, pilot-tested across 2 warehouses with 5 operators. Replaced paper-based workflows with mobile task tracking on Android phones, role-based state machines, order tracking, and real-time manager visibility.",
     image: {
-      name: "Actions",
-      source: "/main-page/actions.jpg",
+      name: "Warehouse Management System",
+      source: "/main-page/warehouse-management-system.jpg",
     },
     isPrivate: true,
   },
   {
     id: 3,
-    name: "Investments Manager",
+    name: "Ecosystem",
     description:
-      "Transaction recording and data analysis powered by AI agents.",
+      "Automated infrastructure using Ansible, Docker, HashiCorp Vault, and self-hosted GitHub Actions runners across 30 Linux servers and 1 Windows server. Manages 40 containerized services and ~200 monthly deployments, reducing server setup from days to 10 minutes and service deploys to 5 minutes.",
     image: {
-      name: "Investments Manager",
-      source: "/main-page/investments.jpg",
+      name: "Ecosystem",
+      source: "/main-page/ecosystem.jpg",
     },
     isPrivate: true,
   },
   {
     id: 4,
-    name: "AI Robot",
+    name: "Home Server Automation",
     description:
-      "ESP32-S3 programmed to act as an AI-powered family robot with various sensors.",
+      "Ansible scripts for home server management and infrastructure.",
     image: {
-      name: "AI Robot",
-      source: "/main-page/ai-robot.jpg",
+      name: "Home Server Automation",
+      source: "/main-page/home-server.jpg",
     },
     isPrivate: true,
   },
   {
     id: 5,
-    name: "City Simulation",
+    name: "Campaigns",
     description:
-      "Real-time city simulation with role-based agents moving on a hex grid.",
+      "Retail checkout engine built with Python (FastAPI) for POS devices. Evaluates active marketing campaigns, calculates real-time basket pricing across complex discount rules, manages loyalty cards with reward points, and generates purchase receipts with itemized totals and promotional gifts.",
     image: {
-      name: "Hexagonal shaped city center",
-      source: "/main-page/city-simulator.jpg",
+      name: "Campaigns",
+      source: "/main-page/campaigns.jpg",
     },
-    url: {
-      name: "GitHub",
-      address: "https://github.com/datogoglidze/city-simulation-service.git",
-    },
-    isPrivate: false,
+    isPrivate: true,
   },
   {
     id: 6,
-    name: "Bloknot",
-    description: "Manage basic notes.",
+    name: "Notifications",
+    description:
+      "FastAPI service used by 3 companies, processing an average of 42,000 messages per day. Replaced direct MSSQL Agent HTTP jobs with an extensible provider-adapter architecture supporting MSG and Silknet for SMS and SMTP for email.",
     image: {
-      name: "Note on a wall",
-      source: "/main-page/bloknot.jpg",
+      name: "Notifications",
+      source: "/main-page/notifications.jpg",
     },
-    url: {
-      name: "GitHub",
-      address: "https://github.com/datogoglidze/bloknot.git",
-    },
-    isPrivate: false,
+    isPrivate: true,
   },
   {
     id: 7,
@@ -99,68 +93,89 @@ export const PROJECTS: Project[] = [
   },
   {
     id: 8,
-    name: "Notifications",
-    description:
-      "FastAPI service used by 3 companies, processing an average of 42,000 messages per day. Replaced direct MSSQL Agent HTTP jobs with an extensible provider-adapter architecture supporting MSG and Silknet for SMS and SMTP for email.",
+    name: "Bloknot",
+    description: "Manage basic notes.",
     image: {
-      name: "Notifications",
-      source: "/main-page/notifications.jpg",
+      name: "Note on a wall",
+      source: "/main-page/bloknot.jpg",
     },
-    isPrivate: true,
+    url: {
+      name: "GitHub",
+      address: "https://github.com/datogoglidze/bloknot.git",
+    },
+    isPrivate: false,
   },
   {
     id: 9,
-    name: "Campaigns",
+    name: "City Simulation",
     description:
-      "Retail checkout engine built with Python (FastAPI) for POS devices. Evaluates active marketing campaigns, calculates real-time basket pricing across complex discount rules, manages loyalty cards with reward points, and generates purchase receipts with itemized totals and promotional gifts.",
+      "Real-time city simulation with role-based agents moving on a hex grid.",
     image: {
-      name: "Campaigns",
-      source: "/main-page/campaigns.jpg",
+      name: "Hexagonal shaped city center",
+      source: "/main-page/city-simulator.jpg",
     },
-    isPrivate: true,
+    url: {
+      name: "GitHub",
+      address: "https://github.com/datogoglidze/city-simulation-service.git",
+    },
+    isPrivate: false,
   },
   {
     id: 10,
-    name: "Home Server Automation",
+    name: "AI Robot",
     description:
-      "Ansible scripts for home server management and infrastructure.",
+      "ESP32-S3 programmed to act as an AI-powered family robot with various sensors.",
     image: {
-      name: "Home Server Automation",
-      source: "/main-page/home-server.jpg",
+      name: "AI Robot",
+      source: "/main-page/ai-robot.jpg",
     },
     isPrivate: true,
   },
   {
     id: 11,
-    name: "Ecosystem",
+    name: "Investments Manager",
     description:
-      "Automated infrastructure using Ansible, Docker, HashiCorp Vault, and self-hosted GitHub Actions runners across 30 Linux servers and 1 Windows server. Manages 40 containerized services and ~200 monthly deployments, reducing server setup from days to 10 minutes and service deploys to 5 minutes.",
+      "Transaction recording and data analysis powered by AI agents.",
     image: {
-      name: "Ecosystem",
-      source: "/main-page/ecosystem.jpg",
+      name: "Investments Manager",
+      source: "/main-page/investments.jpg",
     },
     isPrivate: true,
   },
   {
     id: 12,
-    name: "Warehouse Management System",
-    description:
-      "Full-stack platform built with Python (FastAPI), React, DevExtreme, and MSSQL, pilot-tested across 2 warehouses with 5 operators. Replaced paper-based workflows with mobile task tracking on Android phones, role-based state machines, order tracking, and real-time manager visibility.",
+    name: "Actions",
+    description: "Reusable Workflows for project deployment.",
     image: {
-      name: "Warehouse Management System",
-      source: "/main-page/warehouse-management-system.jpg",
+      name: "Actions",
+      source: "/main-page/actions.jpg",
     },
     isPrivate: true,
   },
   {
     id: 13,
-    name: "Bolt Integration",
+    name: "GitHub Workflow Dispatcher",
     description:
-      "Periodically synchronizes products, prices, and inventory remainders with Bolt API.",
+      "Distributed dispatching and scheduling platform running ~30 workflows an average of 10,000 times monthly across 30 servers to replace unreliable GitHub Actions native cron schedules; built with FastAPI, APScheduler, SQLite, React 19, and Docker, featuring token bucket rate limiting with jitter, a management dashboard, and a FastMCP server for AI agent workflow automation.",
     image: {
-      name: "Bolt Integration",
-      source: "/main-page/bolt-integration.png",
+      name: "GitHub Workflow Dispatcher",
+      source: "/main-page/workflow-scheduler.jpg",
     },
     isPrivate: true,
+  },
+  {
+    id: 14,
+    name: "Hearthboard",
+    description:
+      "Cozy tavern prep board for coordinating raid rosters, consumables, and assignments in real time.",
+    image: {
+      name: "Hearthboard",
+      source: "/main-page/hearthboard.jpg",
+    },
+    url: {
+      name: "Website",
+      address: "https://prep.schwifter.dev",
+    },
+    isPrivate: false,
   },
 ];
