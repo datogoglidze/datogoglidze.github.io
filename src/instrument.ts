@@ -27,7 +27,7 @@ Sentry.init({
   ],
   sendDefaultPii: true,
   tracesSampleRate: 1.0,
-  tracePropagationTargets: ["localhost", /^https:\/\/datogoglidze\.github\.io/],
+  tracePropagationTargets: ["localhost", /^https:\/\/schwifter\.dev/],
   replaysSessionSampleRate: 0.1,
   replaysOnErrorSampleRate: 1.0,
 });

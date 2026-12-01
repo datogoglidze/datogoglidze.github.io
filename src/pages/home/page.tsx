@@ -6,7 +6,7 @@ export default function HomePage() {
   return (
     <>
       <SEOHead
-        title="David Goglidze"
+        title="Davit Goglidze"
         description="Schwifter's personal site — software engineering projects, learning resources, articles, music, and more."
         path="/"
       />
