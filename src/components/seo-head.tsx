@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 
-const BASE_URL = "https://datogoglidze.github.io";
+const BASE_URL = "https://schwifter.dev";
 const SITE_NAME = "Schwifter";
 const AUTHOR_NAME = "David Goglidze";
 const OG_IMAGE = `${BASE_URL}/og-image.png`;

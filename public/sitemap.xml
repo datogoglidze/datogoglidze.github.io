@@ -1,42 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://datogoglidze.github.io</loc>
+    <loc>https://schwifter.dev</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://datogoglidze.github.io/learning</loc>
+    <loc>https://schwifter.dev/learning</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://datogoglidze.github.io/gaming</loc>
+    <loc>https://schwifter.dev/gaming</loc>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://datogoglidze.github.io/tech</loc>
+    <loc>https://schwifter.dev/tech</loc>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://datogoglidze.github.io/finance</loc>
+    <loc>https://schwifter.dev/finance</loc>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://datogoglidze.github.io/memes</loc>
+    <loc>https://schwifter.dev/memes</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://datogoglidze.github.io/music</loc>
+    <loc>https://schwifter.dev/music</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://datogoglidze.github.io/my-gear</loc>
+    <loc>https://schwifter.dev/my-gear</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
