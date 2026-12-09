@@ -27,7 +27,7 @@ export default function HomePage() {
 
         <div className="bg-muted/50 flex-1 rounded-xl p-6 pt-4">
           <h1 className="text-2xl font-medium mb-4">Projects</h1>
-          <div className="grid auto-rows-min gap-4 sm:grid-cols-2 lg:grid-cols-4 xl:grid-cols-5">
+          <div className="grid auto-rows-min gap-4 grid-cols-[repeat(auto-fill,minmax(min(100%,17rem),1fr))]">
             {PROJECTS.map((project) => (
               <ProjectCard key={project.id} project={project} />
             )).reverse()}

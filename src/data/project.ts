@@ -7,6 +7,7 @@ export interface Project {
   image: Image;
   url?: Url;
   isPrivate?: boolean;
+  isOrganization?: boolean;
 }
 
 export const PROJECTS: Project[] = [
@@ -20,28 +21,31 @@ export const PROJECTS: Project[] = [
       source: "/main-page/bolt-integration.png",
     },
     isPrivate: true,
+    isOrganization: true,
   },
   {
     id: 2,
     name: "Warehouse Management System",
     description:
-      "Full-stack platform built with Python (FastAPI), React, DevExtreme, and MSSQL, pilot-tested across 2 warehouses with 5 operators. Replaced paper-based workflows with mobile task tracking on Android phones, role-based state machines, order tracking, and real-time manager visibility.",
+      "Full-stack platform built with Python (FastAPI), React, DevExtreme, and MSSQL. Replaced paper-based workflows with mobile task tracking on Android phones, role-based state machines, order tracking, and real-time manager visibility.",
     image: {
       name: "Warehouse Management System",
       source: "/main-page/warehouse-management-system.jpg",
     },
     isPrivate: true,
+    isOrganization: true,
   },
   {
     id: 3,
     name: "Ecosystem",
     description:
-      "Automated infrastructure using Ansible, Docker, HashiCorp Vault, and self-hosted GitHub Actions runners across 30 Linux servers and 1 Windows server. Manages 40 containerized services and ~200 monthly deployments, reducing server setup from days to 10 minutes and service deploys to 5 minutes.",
+      "Automated infrastructure using Ansible, Docker, HashiCorp Vault, and self-hosted GitHub Actions runners across Linux servers. Manages containerized services and deployments, reducing server setup from days to 10 minutes and service deploys to 5 minutes.",
     image: {
       name: "Ecosystem",
       source: "/main-page/ecosystem.jpg",
     },
     isPrivate: true,
+    isOrganization: true,
   },
   {
     id: 4,
@@ -64,17 +68,19 @@ export const PROJECTS: Project[] = [
       source: "/main-page/campaigns.jpg",
     },
     isPrivate: true,
+    isOrganization: true,
   },
   {
     id: 6,
     name: "Notifications",
     description:
-      "FastAPI service used by 3 companies, processing an average of 42,000 messages per day. Replaced direct MSSQL Agent HTTP jobs with an extensible provider-adapter architecture supporting MSG and Silknet for SMS and SMTP for email.",
+      "FastAPI service processing thousands of messages per day. Replaced direct MSSQL Agent HTTP jobs with an extensible provider-adapter architecture supporting MSG and Silknet for SMS and SMTP for email.",
     image: {
       name: "Notifications",
       source: "/main-page/notifications.jpg",
     },
     isPrivate: true,
+    isOrganization: true,
   },
   {
     id: 7,
@@ -151,17 +157,19 @@ export const PROJECTS: Project[] = [
       source: "/main-page/actions.jpg",
     },
     isPrivate: true,
+    isOrganization: true,
   },
   {
     id: 13,
     name: "GitHub Workflow Dispatcher",
     description:
-      "Distributed dispatching and scheduling platform running ~30 workflows an average of 10,000 times monthly across 30 servers to replace unreliable GitHub Actions native cron schedules; built with FastAPI, APScheduler, SQLite, React 19, and Docker, featuring token bucket rate limiting with jitter, a management dashboard, and a FastMCP server for AI agent workflow automation.",
+      "Distributed dispatching and scheduling platform. Replace unreliable GitHub Actions native cron schedules; built with FastAPI, APScheduler, SQLite, React 19, and Docker, featuring token bucket rate limiting with jitter, a management dashboard, and a FastMCP server for AI agent workflow automation.",
     image: {
       name: "GitHub Workflow Dispatcher",
       source: "/main-page/workflow-scheduler.jpg",
     },
     isPrivate: true,
+    isOrganization: true,
   },
   {
     id: 14,

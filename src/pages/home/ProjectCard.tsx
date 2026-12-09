@@ -25,7 +25,7 @@ export function ProjectCard({ project }: { project: Project }) {
     : project.description;
 
   return (
-    <Card className="bg-muted/50 card-bounce">
+    <Card className="bg-muted/50 card-bounce min-w-0">
       <CardHeader>
         <CardTitle>{project.name}</CardTitle>
         {isTruncated ? (
@@ -61,7 +61,9 @@ export function ProjectCard({ project }: { project: Project }) {
             className="w-full text-muted-foreground"
           >
             <Lock className="h-3 w-3" />
-            Private
+            {project.isOrganization
+              ? "Private Organization"
+              : "Private Personal"}
           </Button>
         ) : project.url?.address ? (
           <Button variant="outline" size="sm" asChild className="w-full">
