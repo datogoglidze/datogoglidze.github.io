@@ -1,6 +1,6 @@
 import { launch } from "puppeteer";
 import { createServer } from "http";
-import { readFileSync, writeFileSync, mkdirSync } from "fs";
+import { readFileSync, writeFileSync } from "fs";
 import { join, dirname } from "path";
 import { fileURLToPath } from "url";
 
@@ -66,11 +66,7 @@ async function prerender() {
       console.log("  -> index.html");
     } else {
       writeFileSync(join(DIST, `${route}.html`), html);
-
-      const routeDir = join(DIST, route);
-      mkdirSync(routeDir, { recursive: true });
-      writeFileSync(join(routeDir, "index.html"), html);
-      console.log(`  -> ${route}.html + ${route}/index.html`);
+      console.log(`  -> ${route}.html`);
     }
 
     await page.close();
