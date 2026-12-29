@@ -9,6 +9,7 @@ interface SEOHeadProps {
   title: string;
   description: string;
   path?: string;
+  noindex?: boolean;
 }
 
 const SEO_ATTR = "data-seo";
@@ -25,6 +26,10 @@ function setMeta(attr: string, value: string, content: string) {
   el.content = content;
 }
 
+function removeMeta(attr: string, value: string) {
+  document.head.querySelector(`meta[${attr}="${value}"]`)?.remove();
+}
+
 function setCanonical(href: string) {
   let el = document.head.querySelector<HTMLLinkElement>(
     'link[rel="canonical"]'
@@ -38,7 +43,12 @@ function setCanonical(href: string) {
   el.href = href;
 }
 
-export function SEOHead({ title, description, path = "/" }: SEOHeadProps) {
+export function SEOHead({
+  title,
+  description,
+  path = "/",
+  noindex = false,
+}: SEOHeadProps) {
   const fullTitle = `${title} | ${SITE_NAME}`;
   const normalizedPath =
     path.endsWith("/") && path.length > 1 ? path.slice(0, -1) : path;
@@ -49,6 +59,11 @@ export function SEOHead({ title, description, path = "/" }: SEOHeadProps) {
 
     setMeta("name", "description", description);
     setMeta("name", "author", AUTHOR_NAME);
+    if (noindex) {
+      setMeta("name", "robots", "noindex, follow");
+    } else {
+      removeMeta("name", "robots");
+    }
     setCanonical(canonicalUrl);
 
     setMeta("property", "og:type", "website");
@@ -59,7 +74,7 @@ export function SEOHead({ title, description, path = "/" }: SEOHeadProps) {
     setMeta("property", "og:image", OG_IMAGE);
     setMeta("property", "og:image:width", "1200");
     setMeta("property", "og:image:height", "630");
-  }, [fullTitle, description, canonicalUrl]);
+  }, [fullTitle, description, canonicalUrl, noindex]);
 
   return null;
 }
